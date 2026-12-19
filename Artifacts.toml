@@ -1,174 +1,174 @@
 [[CMake]]
 arch = "aarch64"
-git-tree-sha1 = "a85be9f4a6637ee6808bfc529d8ef444b0554881"
+git-tree-sha1 = "d57fedd4a3a8d12ed5296b41dcd9282781fbfe9d"
 os = "macos"
 
     [[CMake.download]]
-    sha256 = "765f2742f90ef6913ac0bf022965bf2d60dd4685c1b46b82ae238c191b3b1094"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "d84f46cdd6e47eb1f2a824babab6f713f6abf2ecdcfd88a4876af9ae19ad1ad9"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-apple-darwin.tar.gz"
 [[CMake]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "47106bb8380f7185925181312b7cc67961fd60b6"
+git-tree-sha1 = "9104de3dde5a6e0f7fcc6513792ac2dda557bb28"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "6b5a9956b3e8c2dab2be2ad6c389c269e08e42f60b50b2c1f42429b91f19bbdf"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "73d22715ac77f71554667d914f68f03e33e8b550cd089249e5d4a5d9d2ed9ee5"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-linux-gnu-cxx11.tar.gz"
 [[CMake]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "41795e36932f6ac69b96f50a22c535e0db956a0f"
+git-tree-sha1 = "e11530449542619158b2ba97b009f5fd60ba659e"
 libc = "musl"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "01962f30e805090a262b9b3249fd94de828637a52e064775c1c18c6459140a00"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "ee6cf6b14019da82bdc6ae8934a4b0f4532fe438885c763abb72b30e32702909"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-linux-musl-cxx11.tar.gz"
 [[CMake]]
 arch = "aarch64"
-git-tree-sha1 = "42b7aa050634bd47a554dd3eafd1b47caa1109e1"
+git-tree-sha1 = "9808cdfc7e560e811a2a3e1f2bdfbf6f18184e10"
 os = "freebsd"
 
     [[CMake.download]]
-    sha256 = "414bcab6784e4a6734efbbd7379a7f66ebf747fbcfa40e3200f8726564f1d0d3"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "72653caf733e6bd2f201d8f13fb840a58f108767c1e338da12e67626b5d43bee"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-unknown-freebsd.tar.gz"
 [[CMake]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "117097db2f4898b2634453150ae4277819ec40d1"
+git-tree-sha1 = "abe612803c78cf7cfb4dc354d6af256d2b5bbffb"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "e478a1dfa6b19d54b2ad28aa2bba6eeba914a6b101623346f11c8b1c33e7367f"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "e550fea97d7569ac76ed4f5d925bce1f6115b3e609c096588e06a83d74264ab2"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[CMake]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5d9050a879a4d6d69ba91d7146f1b4eb902ced9a"
+git-tree-sha1 = "25f2f38191ec26c67a7fc4b0b168788ac83bd6f2"
 libc = "musl"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "39b4dbd1a4377e937588ef1925c7a33bcdc8f3c4f0a91a24efaadc358db1545c"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "eb1531fb028efb7ca61df3cf80c41f3bcc3a4ae3d52ee5ae13fc4406cde1645a"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[CMake]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e454e3991d1dc3a3afa2f0b50ab54b99eb068dd2"
+git-tree-sha1 = "c34e132f718ab7741ac90ee7271a115fe32576c9"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "c79f914cc19efae1d3485a390921f6786958fd59b4bded15516cb17f17d6531d"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "6e4fcd3bd3f49a3f98192f564d5bbef8e337c55243b7bb90a9494e44e0237053"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[CMake]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1e2c427f1a717c693cd19af1d793bb9a65f7d5cc"
+git-tree-sha1 = "03091acff6e83cb5b45ec2fc7617e06716e6a27f"
 libc = "musl"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "54083f15145c68becacdacedf8f7a6ebc9d3b427b9b14e8910f18a063409730c"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "3cef27fd52c09378d5a6cc9a08a98fd0d921519ec9abe646afb49d33797e008c"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[CMake]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "764c89b2bdff083e6202e486525e41c00f7f8e62"
+git-tree-sha1 = "218d33fc602828e75225974537a5c06680a8e668"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "57cac70c36da0d51c1e40e4f33965c8a4be2f49920bf9936c2b783fd11fbe405"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "4adb495a8a2ba31bd5d0008264b3bfb28bfea5874cb2140cb3e839e8c27c2e3b"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.i686-linux-gnu-cxx11.tar.gz"
 [[CMake]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9d487503fcd8b0d2ed9f8cff1c0f3fff164f5fd6"
+git-tree-sha1 = "5049c4a053c9990cd3edc80507ad45fbe37d89f4"
 libc = "musl"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "9c3bbcd0ffbf9f24c0218efc56efbf6d7ee60de0ba689fb545b73b5b99868693"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "1385ded0f5745e0d97ffef1db0c11e6c000385704e46aea152563a499d2ea59e"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.i686-linux-musl-cxx11.tar.gz"
 [[CMake]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "723bbf3d204574f8b039d6c9e2fc7f5c185c93cc"
+git-tree-sha1 = "8796f83c6534d579a5c6071750021c09e7a6b7af"
 os = "windows"
 
     [[CMake.download]]
-    sha256 = "6a7f356a93286d7611f4dd8700e364e8b0e3106b321f7fcf8952c7f958f323c6"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "7a9ca7ea2b21b92645ae5e5dd6f208ef1bcc30b1d29d7426010d4274db0db29f"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.i686-w64-mingw32-cxx11.tar.gz"
 [[CMake]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "547e2be8d5176de635c1d843a9c8ec7bfd291c03"
+git-tree-sha1 = "0dc0a47cb9ba70e398b7846b154a4d261e7b8649"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "c073e619de74d4d2fff5253d3de51686e51477446ebead7836a8eff1d2234c8e"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "00c465395ae8b0cf09f20a4389bc46721e69353f1af6e41713b1df162f4a41f8"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[CMake]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "485128ef1a09345966b617e64c648578d7677ea1"
+git-tree-sha1 = "2ec886d38afe9f34848ab9648961e892d4502d86"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "ec7326fb145a337661ac0c751655961e8a67a5bd4d2b4da8d8f0cef026029b6e"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "b837c32db8401ee65ddc26166477c43447f6918989c7a6c08b677ab0187f4714"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.riscv64-linux-gnu-cxx11.tar.gz"
 [[CMake]]
 arch = "x86_64"
-git-tree-sha1 = "6916f10c764b6ef345ce7c9db6e3323e0797bee6"
+git-tree-sha1 = "672861bb2536b0c602a745fde0bbf73f913c542b"
 os = "macos"
 
     [[CMake.download]]
-    sha256 = "b0e094fc015c02279524f2f4eff9eb1811e09d7d50c8cb6bebaefdeba2bc703a"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "4bdece1c7324e1f748eee618396181e01f7043ec44c7666429217c0a4f481ca9"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-apple-darwin.tar.gz"
 [[CMake]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a34ccc529e4565f23d5b4e10c5bc666a9bc3e4de"
+git-tree-sha1 = "fd25bdb9267a9514b755543dd42405729e04b7e0"
 libc = "glibc"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "e8d5260082f57666fa79624dfbfb537bb60da3dbd7cb5f1dc3c99cc165455335"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "fbf431a268512f2d1209503790868d3b69aeb9ce00f5d659dc7841e7eac78b97"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-linux-gnu-cxx11.tar.gz"
 [[CMake]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2e38089c898b2ac1f461b3c39f256fa2c98bcccf"
+git-tree-sha1 = "b55ea487bea4b083ad95dc4b5266397cdcf0ea82"
 libc = "musl"
 os = "linux"
 
     [[CMake.download]]
-    sha256 = "8c7afd71fdc0839df5fcde03b935ccdcc33a6f7beb2d761cf276d56b4d2e4dfc"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "f1bada3685033d29c9ac47cb6b3c1c0ec249ac83e9ed844bcce5647fe373ad0f"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-linux-musl-cxx11.tar.gz"
 [[CMake]]
 arch = "x86_64"
-git-tree-sha1 = "e04dbb973555e6a2fe9c9ce08ea009e8d56e064c"
+git-tree-sha1 = "93fbb7d497dddef67168e5e49f30f6538ccb9252"
 os = "freebsd"
 
     [[CMake.download]]
-    sha256 = "d586af16072c6efdeb05f5b38ca4088cc46f637efc7296ef5fe61d6ad068db65"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "10b7f989633dc8a1b55a87a500e0dd33e7fc4a060ec2a6126818c3f09f2a4fa8"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-unknown-freebsd.tar.gz"
 [[CMake]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "44692e4a5b8d33dd79dea64dea3ce6a4362c60a1"
+git-tree-sha1 = "b15cb4f42dee9cbf48fed7e9e7552dd9485befd2"
 os = "windows"
 
     [[CMake.download]]
-    sha256 = "bab45ea5092bcec448c083b917ee82c11eafb0d541bea259ff628193f3416211"
-    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.1+0/CMake.v4.5.1.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "1433c8396754a8b6034e3f08badf6b7a033784e57a591440caac8adb6dca143d"
+    url = "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-w64-mingw32-cxx11.tar.gz"
